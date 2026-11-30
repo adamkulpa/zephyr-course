@@ -13,7 +13,7 @@
 #include <zephyr/dt-bindings/input/input-event-codes.h>
 
 / {
-	model = "STMicroelectronics STM32G071RB-NUCLEO board";
+	model = "Custom board based on STMicroelectronics STM32G071RB-NUCLEO board";
 	compatible = "st,stm32g071rb-nucleo";
 
 	chosen {
